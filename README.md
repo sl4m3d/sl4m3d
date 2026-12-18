@@ -8,7 +8,6 @@ I enjoy exploring how software and hardware work together, developing open-sourc
 
 - **[ReforgeOS](https://github.com/sl4m3d/reforgeos)** — A Debian-based operating system designed to give older hardware a new purpose as capable servers.
 - **[MiiNoraOS](https://github.com/sl4m3d/miinoraOS)** — An experimental Linux-based operating system project for the Nintendo 3DS.
-- **GalaxyBot** — A Discord bot built with JavaScript.
 
 ### Interests
 
@@ -28,4 +27,3 @@ Linux · Systems Development · Software Engineering · Open Source · Self-Host
 ### Links
 
 - Website: https://sl4m3d.xo.je
-- GitHub: https://github.com/sl4m3d
